@@ -6,7 +6,7 @@
 A python save editor for Undertale that is currently in WIP.
 For now, it supports having both editable undertale.ini and file0. Additional support for Deltarune or fangames like Undertale Yellow will come out in future updates.
 The sole reason why there are two updates so fast is because I made them before making a repository.
-Windows exclusive (for now).
+Fully supports the PC and has Linux ports from now on.
 
 # Requirements
 UEdit requires following:
@@ -33,14 +33,9 @@ For file0:
 For file9:
 - ...Copying file0 over it
 
-For data.win:
+For data.win (PC only):
 - Enabling/disabling Debug Mode
 - Backing up/Restoring
-
-# Why do versions have the "| PC" prefix?
-I plan to have releases for:
-- Linux
-- R36S.
 
 # Any updates soon?
 Maybe. Can't say.
