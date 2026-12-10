@@ -53,8 +53,8 @@ Maybe. Can't say.
 - White: Info/Misc
 
 # Roadmap?
-- Alpha 1-4 | LINUX
-- Beta 1
+- Alpha 4 | Linux (DONE)
+- Beta 1 PC/Linux
 
 ```text
 =--------------------------------------------------- =
