@@ -49,7 +49,7 @@ Maybe. Can't say.
 
 # Roadmap?
 - Alpha 4 | Linux (DONE)
-- Beta 1 PC/Linux
+- Beta 1 PC/Linux (DONE)
 
 ```text
 =--------------------------------------------------- =
